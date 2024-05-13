@@ -1,3 +1,9 @@
+https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/understand-ea-roles
+
+https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/azure-billing-enterprise-agreement
+
+https://learn.microsoft.com/en-us/entra/fundamentals/how-subscriptions-associated-directory
+
 
 ![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/ea246797-8c8f-4c5f-ade1-83bcd27f2038)
 ![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/f73917d5-1f89-48db-abe8-c8222e9d1f6f)
@@ -30,10 +36,8 @@ When a user signs up for a Microsoft cloud service, a new Microsoft Entra tenant
 
 While users may only have a single authentication home directory, users may participate as guests in multiple directories. You can see both the home and guest directories for each user in Microsoft Entra ID.
 
-https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/understand-ea-roles
 
-https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/azure-billing-enterprise-agreement
-
-https://learn.microsoft.com/en-us/entra/fundamentals/how-subscriptions-associated-directory
 
 https://learn.microsoft.com/en-us/entra/fundamentals/
+![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/75b6640b-4dac-4b53-97dc-c918b0eac805)
+
