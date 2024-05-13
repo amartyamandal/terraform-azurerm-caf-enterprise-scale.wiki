@@ -42,4 +42,47 @@ https://learn.microsoft.com/en-us/entra/fundamentals/
 ![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/75b6640b-4dac-4b53-97dc-c918b0eac805)
 
 https://learn.microsoft.com/en-us/entra/fundamentals/add-custom-domain
+https://learn.microsoft.com/en-us/entra/fundamentals/users-default-permissions
+https://learn.microsoft.com/en-us/entra/fundamentals/concept-learn-about-groups
+![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/73a326bc-3c66-486e-bf33-a1d1d04645ad)
 
+https://learn.microsoft.com/en-us/entra/fundamentals/five-steps-to-full-application-integration
+Active Directory Federation Services
+Evaluate use of AD FS for authentication with SaaS apps, line of business (LOB) apps, also Microsoft 365 and Microsoft Entra apps.
+![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/7c812bb6-53c1-43b2-97f1-4cf311fb74f4)
+
+Improve the configuration illustrated in the previous diagram by moving application authentication to Microsoft Entra ID. Enable sign-on for apps and ease application discovery with the My Apps portal.
+
+Learn more:
+
+[Move application authentication to Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-adfs-apps-stages)
+[Sign in and start apps from the My Apps portal](https://support.microsoft.com/account-billing/sign-in-and-start-apps-from-the-my-apps-portal-2f3b1bae-0e5a-4a86-a33e-876fbd2a4510)
+See the following diagram of app authentication simplified by Microsoft Entra ID.
+
+![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/442386f5-19ff-4214-90c4-63e5fbe0cd6f)
+After Microsoft Entra ID is the central IdP, you might be able to discontinue AD FS.
+![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/a304f7f9-24d3-477e-85a5-9723e50dcfc1)
+
+You can migrate apps that use a different cloud-based IdP. Your organization might have multiple Identity Access Management (IAM) solutions. Migrating to one Microsoft Entra infrastructure can reduce dependencies on IAM licenses and infrastructure costs. If you paid for Microsoft Entra ID with Microsoft 365 licenses, likely you don't have to purchase another IAM solution.
+
+Integrate on-premises applications
+Traditionally, application security enabled access during a connection to a corporate network. However, organization grant access to apps for customers, partners, and/or employees, regardless of location. Application Proxy Service in Microsoft Entra connects on-premises apps to Microsoft Entra ID and doesn't require edge servers or more infrastructure.
+
+See: [Using Microsoft Entra application proxy to publish on-premises apps for remote users](https://learn.microsoft.com/en-us/entra/identity/app-proxy/overview-what-is-app-proxy)
+
+The following diagram illustrates Application Proxy Service processing a user request.
+
+![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/c2af1f64-6d80-49e5-ae9d-ce0680924165)
+See: [Tutorial: Add an on-premises application for remote access through Application Proxy in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-add-on-premises-application)
+
+In addition, integrate application delivery controllers like F5 BIG-IP APM, or Zscaler Private Access, with Microsoft Entra ID. Benefits are modern authentication and identity management, traffic management, and security features. We call this solution secure hybrid access.
+
+See: [Secure hybrid access: Protect legacy apps with Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/secure-hybrid-access)
+
+For the following services, there are Microsoft Entra integration tutorials.
+
+[Tutorial: Microsoft Entra SSO integration with Akamai](https://learn.microsoft.com/en-us/entra/identity/saas-apps/akamai-tutorial)
+[Tutorial: Microsoft Entra SSO integration with Citrix ADC Security Assertion Markup Language (SAML) Connector for Microsoft Entra ID (Kerberos-based authentication)](https://learn.microsoft.com/en-us/entra/identity/saas-apps/citrix-netscaler-tutorial)
+Formerly known as Citrix NetScaler
+[Integrate F5 BIG-IP with Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-integration)
+[Tutorial: Integrate Zscaler Private Access (ZPA) with Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/saas-apps/zscalerprivateaccess-tutorial)
