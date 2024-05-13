@@ -3,6 +3,7 @@
 
 Please refer to the following to learn about the module:
 
+- [Pre Requisites]
 - [Getting Started][wiki_getting_started]
 - [Module Permissions][wiki_module_permissions]
 - [Module Variables][wiki_module_variables]
