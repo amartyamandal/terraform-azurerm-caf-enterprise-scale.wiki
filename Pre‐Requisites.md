@@ -41,3 +41,5 @@ While users may only have a single authentication home directory, users may part
 https://learn.microsoft.com/en-us/entra/fundamentals/
 ![image](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/assets/14873754/75b6640b-4dac-4b53-97dc-c918b0eac805)
 
+https://learn.microsoft.com/en-us/entra/fundamentals/add-custom-domain
+
