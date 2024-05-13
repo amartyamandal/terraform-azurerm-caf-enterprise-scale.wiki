@@ -3,7 +3,7 @@
 
 Please refer to the following to learn about the module:
 
-- [Pre Requisites][Pre‐Requisites]
+- [Pre‐Requisites](https://github.com/amartyamandal/terraform-azurerm-caf-enterprise-scale/wiki/Pre%E2%80%90Requisites)]
 - [Getting Started][wiki_getting_started]
 - [Module Permissions][wiki_module_permissions]
 - [Module Variables][wiki_module_variables]
